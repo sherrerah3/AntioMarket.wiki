@@ -1,7 +1,7 @@
 # Entregable (Entregable.md)
 
 ## 1. Logo del equipo
-*(Inserta aquí el logo que diseñen para su equipo)*  
+![WhatsApp Image 2025-08-29 at 18 46 19_6f70b49d](https://github.com/user-attachments/assets/5ea38315-00d4-481c-8fcd-2ae568d4c01c)
 
 ## 2. Modelo verbal definitivo
 El proyecto consiste en el desarrollo de una **plataforma web de comercio electrónico** orientada a la promoción y venta de productos típicos de los pueblos de Colombia, con un énfasis especial en los pueblos de Antioquia. La aplicación permitirá que los **vendedores locales** puedan registrar sus productos (artesanías, alimentos, prendas de vestir y artículos tradicionales), mientras que los **clientes** podrán explorarlos, conocer su origen cultural y realizar compras de manera sencilla y segura.
@@ -17,7 +17,7 @@ Los **actores involucrados** en el sistema son principalmente dos:
 El **beneficio de la propuesta** es impulsar la economía local y preservar la cultura de los pueblos colombianos al brindar un espacio digital para que los artesanos y comerciantes tradicionales puedan visibilizar sus productos a un público más amplio. De esta forma, se contribuye tanto al fortalecimiento de las raíces culturales como a la generación de nuevas oportunidades de ingresos para las comunidades.
 
 ## 3. Diagrama de clases
-*(Inserta la imagen del diagrama UML con las clases del negocio)*  
+<img width="1280" height="598" alt="image" src="https://github.com/user-attachments/assets/186814d6-4461-4b59-97fa-084669078e83" />
 
 ## 4. Diagrama de arquitectura
 *(Inserta el diagrama MVT de Django con explicación de capas)*  
