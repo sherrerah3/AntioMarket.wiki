@@ -17,6 +17,5 @@ Los **actores involucrados** en el sistema son principalmente dos:
 El **beneficio de la propuesta** es impulsar la economía local y preservar la cultura de los pueblos colombianos al brindar un espacio digital para que los artesanos y comerciantes tradicionales puedan visibilizar sus productos a un público más amplio. De esta forma, se contribuye tanto al fortalecimiento de las raíces culturales como a la generación de nuevas oportunidades de ingresos para las comunidades.
 
 ## 3. Diagrama de clases
-<img width="1500" height="550" alt="image" src="https://github.com/user-attachments/assets/a8d74bed-695d-41ce-ab16-468a28255d84" />
-## 4. Diagrama de arquitectura
+<img width="3840" height="1796" alt="Diagrama de Clases Arquitectura _ Mermaid Chart-2025-09-02-042649" src="https://github.com/user-attachments/assets/af574553-98eb-48d1-8fbf-0a2082592ebf" />## 4. Diagrama de arquitectura
 *(Inserta el diagrama MVT de Django con explicación de capas)*  
