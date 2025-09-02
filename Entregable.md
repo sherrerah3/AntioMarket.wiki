@@ -1,5 +1,3 @@
-# Entregable (Entregable.md)
-
 ## 1. Logo del equipo
 ![WhatsApp Image 2025-08-29 at 18 46 19_6f70b49d](https://github.com/user-attachments/assets/5ea38315-00d4-481c-8fcd-2ae568d4c01c)
 
