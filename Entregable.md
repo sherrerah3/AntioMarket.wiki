@@ -16,5 +16,6 @@ El **beneficio de la propuesta** es impulsar la economía local y preservar la c
 
 ## 3. Diagrama de clases
 <img width="1500" height="500" alt="DiagramaClasesAntioMarket" src="https://github.com/user-attachments/assets/7199cfcd-ace6-4060-aae8-6ac47cae1d24" />
+
 ## 4. Diagrama de arquitectura
 *(Inserta el diagrama MVT de Django con explicación de capas)*  
