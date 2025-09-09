@@ -15,6 +15,6 @@ En esta aplicacion adicionalmente se pueden visualizar todos los productos publi
 
 * **Entregable:** 
 * **Guia de Estilo de Programacion:** 
-* **Reglas de Programacion:** 
+* [**Reglas de Programacion**](https://github.com/sherrerah3/AntioMarket/wiki/Reglas-de-Programaci%C3%B3n)
 * **Funcionalidades Interesantes:** 
 * **Pantallazos de las Secciones mas Importantes:** 
