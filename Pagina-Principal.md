@@ -13,7 +13,7 @@ En esta aplicacion adicionalmente se pueden visualizar todos los productos publi
 
 ## Enlaces a otras paginas de esta wiki:
 
-* **Entregable:** 
+* [**Entregable**](https://github.com/sherrerah3/AntioMarket/wiki/Entregable)
 * **Guia de Estilo de Programacion:** 
 * [**Reglas de Programacion**](https://github.com/sherrerah3/AntioMarket/wiki/Reglas-de-Programaci%C3%B3n)
 * **Funcionalidades Interesantes:** 
