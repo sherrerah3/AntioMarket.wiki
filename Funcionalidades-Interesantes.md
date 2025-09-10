@@ -12,4 +12,16 @@
 
 <img width="674" height="573" alt="image" src="https://github.com/user-attachments/assets/fab8d7ca-9ead-4c93-9b07-27aa8c07117c" />
 
-### 4.
+### 4. Adaptacion entre comprador y vendedor:
+
+**Registro / Inicio de Sesion:**
+
+<img width="152" height="73" alt="image" src="https://github.com/user-attachments/assets/22c23b63-db9f-4636-8662-925c822ec7a2" />
+
+**Comprador:**
+
+<img width="132" height="98" alt="image" src="https://github.com/user-attachments/assets/9a228c4c-ee60-4cb6-87e8-e671a999183c" />
+
+**Vendedor:**
+
+<img width="93" height="97" alt="image" src="https://github.com/user-attachments/assets/223ea415-8fbd-4ffe-b5be-c032bfd7ff3f" />
