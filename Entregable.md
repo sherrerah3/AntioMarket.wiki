@@ -18,4 +18,4 @@ El **beneficio de la propuesta** es impulsar la economía local y preservar la c
 <img width="1500" height="500" alt="DiagramaClasesAntioMarket" src="https://github.com/user-attachments/assets/7199cfcd-ace6-4060-aae8-6ac47cae1d24" />
 
 ## 4. Diagrama de arquitectura
-<img width="3840" height="3651" alt="Untitled diagram _ Mermaid Chart-2025-09-10-013437" src="https://github.com/user-attachments/assets/c9eabe1d-522a-4af4-afcc-c2834fb02655" />
+<img width="1000" height="1000" alt="Untitled diagram _ Mermaid Chart-2025-09-10-013437" src="https://github.com/user-attachments/assets/c9eabe1d-522a-4af4-afcc-c2834fb02655" />
