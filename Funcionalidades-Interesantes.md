@@ -24,4 +24,4 @@
 
 **Vendedor:**
 
-<img width="93" height="97" alt="image" src="https://github.com/user-attachments/assets/223ea415-8fbd-4ffe-b5be-c032bfd7ff3f" />
+<img width="107" height="93" alt="image" src="https://github.com/user-attachments/assets/b25682d6-46ca-4aea-8693-97bcab52c47f" />
