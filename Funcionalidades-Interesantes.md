@@ -1,8 +1,8 @@
 ## A continuacion, adjuntaremos cuatro funcionalidades interestantes que hemos añadido a nuestra aplicacion:
 
-### 1. Busqueda de productos por palabras clave en el nombre o descripcion:
+### 1. Resumen de Pedidos:
 
-<img width="1135" height="588" alt="image" src="https://github.com/user-attachments/assets/2b3165f1-eda4-4221-9e11-133fea5ce4f3" />
+<img width="1125" height="509" alt="image" src="https://github.com/user-attachments/assets/144905a8-299a-4caf-acf0-04889967d802" />
 
 ### 2. Busqueda entre rango de precios (minimo y maximo):
 
