@@ -15,7 +15,7 @@ Los **actores involucrados** en el sistema son principalmente dos:
 El **beneficio de la propuesta** es impulsar la economía local y preservar la cultura de los pueblos colombianos al brindar un espacio digital para que los artesanos y comerciantes tradicionales puedan visibilizar sus productos a un público más amplio. De esta forma, se contribuye tanto al fortalecimiento de las raíces culturales como a la generación de nuevas oportunidades de ingresos para las comunidades.
 
 ## 3. Diagrama de clases
-<img width="3258" height="2224" alt="Diagrama de Clases Arquitectura-2025-11-05-044239" src="https://github.com/user-attachments/assets/3c3eb132-23d6-4e94-9eec-3ab65bcc4cb0" />
+<img width="1616" height="1079" alt="image" src="https://github.com/user-attachments/assets/8a8fa64b-1901-4459-9e4f-788d7591aafc" />
 
 ## 4. Diagrama de arquitectura
 <img width="1000" height="1500" alt="image" src="https://github.com/user-attachments/assets/5479f5e4-44c6-4b53-b752-d1322f1a687d" />
